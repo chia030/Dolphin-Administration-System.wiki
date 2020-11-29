@@ -1,4 +1,4 @@
-## Welcome to the Dolphin-Administration-System wiki!
+
 
 ### Case: Swimming club “The Dolphin”
 The swimming club “The Dolphin” is a minor club on the rise. The club management would
